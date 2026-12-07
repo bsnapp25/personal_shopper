@@ -19,23 +19,23 @@ Everything except the model uses only the Python standard library.
 
 ```bash
 #Setup
-git clone <your-repo-url>
-cd <
+git clone https://github.com/bsnapp25/personal_shopper.git
+cd personal_shopper/personal_shopper_v1
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -U mlx-lm pytest #Need pytest because running tests
 
 #Run
-python shopper.py add "https://www.amazon.com/dp/B0CJZMP7L1" -c Need #test list
+python shopper.py add "amazon_url" -c Need #test list
 
 #DO NOT RUN, currently blocked
-MODE=real python shopper.py add "https://www.amazon.com/dp/B0CJZMP7L1" -c Need #real list
+MODE=real python shopper.py add "amazon_url" -c Need #real list
 
 #Results
 python shopper.py list #test list
 MODE=real python shopper.py list #real list
 ```
-
+TEST AMAZON URL's
 https://www.amazon.com/dp/B0CJZMP7L1
 https://www.amazon.com/dp/B07FDJMC9Q
 https://www.amazon.com/dp/B00NHQFA1I
