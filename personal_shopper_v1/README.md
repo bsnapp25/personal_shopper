@@ -21,7 +21,7 @@ Everything except the model uses only the Python standard library.
 #Setup
 git clone https://github.com/bsnapp25/personal_shopper.git
 cd personal_shopper/personal_shopper_v1
-python3 -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 pip install -U mlx-lm pytest #Need pytest because running tests
 
