@@ -30,6 +30,15 @@ The live source never scrapes store pages. It calls SerpApi, which returns Googl
 1. Make a free account at https://serpapi.com and copy your API key.
 2. In the `personal_shopper_v3` folder: `cp .env.example .env`, then put the key after `SERPAPI_KEY=`. 
 3. Run with `--source live` (global options go **before** the command):
+
+
+If `.env.example` is missing, create `.env` directly instead:
+```bash 
+   printf 'SERPAPI_KEY=\n# SHOPPER_SOURCE=live\n' > .env
+   open -e .env
+   ```
+Fill in your key after `SERPAPI_KEY=` (no quotes or spaces) and save.
+
 ## Run IT
 TEST AMAZON URL's
 https://www.amazon.com/dp/B0CJZMP7L1
